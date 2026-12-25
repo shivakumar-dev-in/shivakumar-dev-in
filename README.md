@@ -1,16 +1,34 @@
-## Hi there 👋
+Hi, I'm Shivakumar L! 👋
 
-<!--
-**shivakumar-dev-in/shivakumar-dev-in** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Software Developer | MCA Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently pursuing a Master of Computer Applications (MCA) and passionate about software development, programming and building practical technology solutions.
+
+💻 Technical Skills
+
+- Programming: Python, PHP, JavaScript
+- Web Technologies: HTML, CSS
+- Database: SQL
+- Tools: GitHub, PHPMyAdmin
+
+🚀 Academic Project
+
+Online Crime Reporting and Analysis System
+
+An MCA academic project focused on organizing and managing crime-related information through a digital platform.
+
+🎯 Currently Focused On
+
+- Improving programming and problem-solving skills.
+- Learning software development practices.
+- Building practical projects.
+- Exploring new technologies.
+
+📫 Connect With Me
+
+- LinkedIn: [Add your LinkedIn profile URL]
+- GitHub: https://github.com/shivakumar-dev-in
+
+Always learning, always building, always improving!
